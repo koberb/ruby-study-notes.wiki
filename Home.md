@@ -12,7 +12,7 @@
 - [Ruby on Rails チュートリアル：実例を使って Rails を学ぼう](http://railstutorial.jp/)
   - (誰か書いて)どんな人向き？ 難易度は？ 感想など
 
-- [Ruby on Rails 4 アプリケーションプログラミング](https://www.amazon.co.jp/gp/product/4774164100/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1)
+- [Ruby on Rails 4 アプリケーションプログラミング](http://amzn.to/2exSQiq)
   - Rails初心者向け
   - 他の言語でWEBアプリケーションを作成したことがある人向け
   - 内容
