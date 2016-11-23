@@ -23,6 +23,7 @@
   - 高性能MVCフレームワークの全機能が体系的に学べる!
 
 - [実践Ruby on Rails 4 現場のプロから学ぶ本格Webプログラミング](http://amzn.to/2fpHyQo)
+  - ![](https://images-na.ssl-images-amazon.com/images/I/515on0tA6BL._AC_SX75_CR,0,0,75,75_.jpg)
   - どんな人向き？ : 実際のアプリケーションを作りながら学ぶ形式
   - 難易度は？ : 初級〜中級。
   - 感想 : 
